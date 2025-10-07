@@ -7,10 +7,10 @@ terraform {
   }
 
   backend "s3" {
-    bucket         = "otel-terraform-eks-state-s3-bucket"
+    bucket         = "otel-terraform-eks-state-dhivya-12345678"  # Update this after Backend apply
     key            = "terraform.tfstate"
     region         = "ap-south-1"
-    dynamodb_table = "terraform-eks-state-locks"
+    dynamodb_table = "terraform-eks-state-locks-dhivya"
     encrypt        = true
   }
 }
